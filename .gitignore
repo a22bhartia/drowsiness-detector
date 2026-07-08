@@ -1,0 +1,57 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+drowsy_env/
+
+# Environment variables and local config
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+
+# Datasets and generated ML artifacts
+raw_dataset/
+data/
+runs/
+weights/
+detection_results/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# Media files commonly used as local test inputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+
+# Keep repository placeholders if added later
+!data/.gitkeep
+!weights/.gitkeep
